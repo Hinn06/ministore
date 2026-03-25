@@ -1,0 +1,5 @@
+{
+  "name": "Remix: StoreMini - Quản lý Cửa hàng",
+  "description": "Hệ thống quản lý bán lẻ toàn diện bao gồm quản lý sản phẩm, đơn hàng, khách hàng, nhân viên và báo cáo doanh thu.",
+  "requestFramePermissions": []
+}
